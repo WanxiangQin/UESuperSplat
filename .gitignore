@@ -1,0 +1,20 @@
+# Unreal generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# IDE/editor noise
+.vs/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local package outputs
+Releases/
+*.zip
